@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+    <!--navbar starts-->
+    <nav
+        class="flex  justify-between lg:px-10 px-3 items-center lg:bg-no-repeat bg-cover border-b-white bg-black sticky top-0 z-50 py-5 border-b border-gray-300">
+    
+        <a href="#"><img src="images/OIP.webp" height="70px" width="70px" alt="logo"></a>
+        <i class="fas fa-bars text-3xl max-lg:block hidden md:block visible"></i>
+        <ul
+            class="flex items-center gap-10 pr-10 text-2xl text-white max-lg:hidden cursor-pointer max-md:flex-col max-lg:gap-5 ">
+            <a href="index.html">
+                <li class="hover:text-gray-600 duration-300">Home</li>
+            </a>
+            <a href="about.html">
+                <li class="hover:text-gray-600 duration-300">About Us</li>
+            </a>
+            <a href="signup.html">
+                <li class="hover:text-gray-600 duration-300">Sign Up</li>
+            </a>
+        </ul>
+    
+        <button class="lg:hidden block">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </nav>
+    <!--navbar ends-->
+    <!--hero section 1 start-->
+    <section
+        class="min-h-screen bg-[linear-gradient(to_bottom,rgba(0,0,0,0.7),rgba(0,0,0,0.2)),url('images/learning.jpg')] bg-cover bg-center">
+        <div class="flex flex-col items-center justify-center h-full text-center px-6 py-100">
+            <h1 class="text-white text-4xl md:text-6xl mb-4">About Us</h1>
+            <p class="text-white text-xl md:text-3xl mb-4">We are a Virtual Learning Environment dedicated to providing accessible, innovative, and engaging educational
+            experiences for learners worldwide. Our platform connects students and educators through interactive tools,
+            collaborative learning, and quality resources. We aim to empower individuals with knowledge, skills, and opportunities
+            for lifelong learning and success.</p>
+        </div>
+    </section>
+    <!--hero section 1 ends-->
+    <!--hero section 2 start-->
+    <section class="min-h-dvh  bg-blue-50 grid lg:grid-cols-2 lg:gap-24 gap-3 ig:py-20 lg:px-28 p-5 items-center">
+        <img src="images/istockphoto.jpg" alt="about 2 " class="w-full">
+        <div class="h-full flex flex-col justify-between lg:py-20 p-3">
+            <div>
+                <h2 class="font-bold text-4xl text-blue-900 mb-5">Mission Statement</h2>
+                <p class="text-gray-500">
+                    A dynamic service organisation that provides timely transportation and logistics solutions with the
+                    highest level of excellence and customer satisfaction, as well as exceptional safety, comfort, and
+                    economic value to our customers and partners.
+                </p>
+            </div>
+            <div>
+                <h2 class="font-bold text-4xl text-blue-900 mb-5">Our Vision</h2>
+                <p class="text-gray-500">
+                    To be recognised amongst current and prospective customers as the model of excellence in the
+                    transportation industry through integration of innovative business practices and consistent emphasis
+                    on customer satisfaction.
+                </p>
+            </div>
+        </div>
+
+    </section>
+    <!--hero section 2 ends-->
+    <!--hero section 3 start-->
+    <section class="min-h-30vh lg:p-32 md:p-10 p-3">
+        <h2 class="text-center text-blue-900 font-extrabold text-3xl md:mb-10 mb-2">
+            Our Core Values
+        </h2>
+        <div class="grid md:grid-cols-3 lg:gap-10 gap-3">
+            <div class="flex items-center justify-center flex-col gap-3">
+                <span
+                    class="border-[8px] border-teal-500 w-14 h-14 inline-flex items-center justify-center rounded-full">
+                    <i class="fa-solid fa-user-group text-lg text-gray-800"></i>
+                </span>
+                <h3 class="text-gray-800 font-bold text-2xl">Safety</h3>
+                <p class="text-center text-gray-500 text-md">
+                    Safety is a fundamental feature of a Virtual Learning Environment (VLE). These platforms are designed to provide a
+                    secure digital space where students and instructors can interact, access learning materials, and complete academic
+                    activities without compromising their personal information. 
+                </p>
+            </div>
+            <div class="flex items-center justify-center flex-col gap-3">
+                <span
+                    class="border-[8px] border-teal-500 w-14 h-14 inline-flex items-center justify-center rounded-full">
+                    <i class="fa-solid fa-people-group text-lg text-gray-800"></i>
+                </span>
+                <h3 class="text-gray-800 font-bold text-2xl">Community</h3>
+                <p class="text-center text-gray-500 text-md">
+                    The Virtual Learning Environment community connects students, teachers, and administrators through collaboration and
+                    communication. It encourages knowledge sharing, peer support, active participation, and teamwork, creating an engaging,
+                    inclusive, and supportive environment that enhances learning outcomes.
+                </p>
+            </div>
+            <div class="flex items-center justify-center flex-col gap-3">
+                <span
+                    class="border-[8px] border-teal-500 w-14 h-14 inline-flex items-center justify-center rounded-full">
+                    <i class="fa-solid fa-handshake text-lg text-gray-800"></i>
+                </span>
+                <h3 class="text-gray-800 font-bold text-2xl">Teamwork</h3>
+                <p class="text-center text-gray-500 text-md">
+                    Virtual Learning Environments promote teamwork by enabling students and instructors to collaborate through group
+                    projects, discussions, and shared activities. This encourages communication, cooperation, problem-solving, and the
+                    exchange of ideas, helping learners develop important academic and professional skills.
+                </p>
+            </div>
+        </div>
+
+    </section>
+    <!--hero sectionn 3 ends-->
+
+    <!--footer starts-->
+    <section class="min-h-dvh bg-black md:p-20 p-3">
+        <div class="grid lg:grid-cols-5 justify-center">
+            <div class="lg:px-3">
+                <h2 class="text-white text-4xl max-lg:text-center capitalize font-bold ml-1 lg:px-7">VLE</h2>
+                <p class="text-lg text-gray-500 mt-3 lg:ml-3 max-lg:text-center">Learn with us, Your number reliable and
+                    trusted online school.</p>
+            </div>
+            <div class="space-y-2 px-7">
+                <h3 class="text-white text-3xl max-lg:text-center capitalize font-bold ml-1">Socials</h3>
+                <p class="text-xl text-gray-500 cursor-pointer hover:text-gray-700 duration-300 max-lg:text-center">
+                    Whatsapp</p>
+                <p class="text-xl text-gray-500 cursor-pointer hover:text-gray-700 duration-300 max-lg:text-center">
+                    Instagram</p>
+                <p class="text-xl text-gray-500 cursor-pointer hover:text-gray-700 duration-300 max-lg:text-center">
+                    Twitter</p>
+            </div>
+            <div class="lg:px-7">
+                <h3 class="text-white text-3xl text-start max-lg:text-center capitalize font-bold ml-1">quick links</h3>
+                <a href="index.html">
+                    <p
+                        class="text-xl text-gray-500 cursor-pointer hover:text-gray-700 duration-300 lg:pl-10 max-lg:text-center">
+                        Home</p>
+                </a>
+                <a href="about.html">
+                    <p
+                        class="text-xl text-gray-500 cursor-pointer hover:text-gray-700 duration-300 lg:pl-10 max-lg:text-center">
+                        About</p>
+                </a>
+                <a href="#">
+                    <p
+                        class="text-xl text-gray-500 cursor-pointer hover:text-gray-700 duration-300 lg:pl-10 max-lg:text-center">
+                        Services</p>
+                </a>
+            </div>
+            <div class="lg:px-7">
+                <h3 class="text-white text-3xl max-lg:text-center capitalize font-bold ml-1">Contact Us</h3>
+                <span class="flex items-center gap-2 overflow-hidden w-fit max-lg:content-center">
+                    <i class="fa-solid fa-phone text-xl text-green-700"></i>
+                    <p class="text-xl text-gray-500 max-lg:text-center">(+234)9053754475</p>
+                </span>
+                <span class="flex items-center gap-2 max-lg:content-center">
+                    <i class="fa-brands fa-whatsapp text-xl text-green-700 max-md:text-center"></i>
+                    <p class="text-xl text-gray-500 max-md:text-center">(+234)9034780378</p>
+                </span>
+                <span class="flex items-center gap-2">
+                    <i class="fa-brands fa-instagram text-xl text-pink-400 max-md:text-center"></i>
+                    <p class="text-xl text-gray-500 max-md:text-center">@vles1234</p>
+                </span>
+                <span class="flex items-center gap-2">
+                    <i class="fa-brands fa-twitter text-xl text-blue-400 max-md:text-center"></i>
+                    <p class="text-xl text-gray-500 max-md:text-center">@vles1234</p>
+                </span>
+            </div>
+            <div class="space-y-2 lg:px-7">
+                <h3 class="text-white text-3xl max-lg:text-center capitalize font-bold ml-1">Support</h3>
+                <p class="text-xl text-gray-500 cursor-pointer hover:text-gray-700 max-lg:text-center">terms & condition
+                </p>
+                <p class="text-xl text-gray-500 cursor-pointer hover:text-gray-700 max-lg:text-center">privacy policy
+                </p>
+            </div>
+        </div>
+        <div class="flex px-20 mt-15 py-8 border-t-1 border-white m-3">
+            <p class="text-xl text-gray-500 text-center w-full">copyright &copy; virtual learning environments. All right
+                reserved</p>
+        </div>
+    </section>
+    <!--footer ends-->
+</body>
+
+</html>
